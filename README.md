@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Payer Intelligence AI
 **Healthcare Policy Benchmarking & Payment Integrity Platform**
 
@@ -61,3 +62,6 @@ npm run dev
 cd backend
 .\.venv\Scripts\pytest -v
 ```
+=======
+# life-insurance-project
+>>>>>>> e1ea09284be55c194ce2fd01cfab10d9adb85812
