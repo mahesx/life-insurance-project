@@ -1,0 +1,24 @@
+{
+  "content_type": "application/pdf",
+  "page_count": 1,
+  "table_count": 0,
+  "ocr_used": false,
+  "ocr_status": "not_needed",
+  "pages": [
+    {
+      "page_number": 1,
+      "section_headings": [
+        "Effective Date: 2026-01-01",
+        "Coverage Decision",
+        "Prior Authorization",
+        "Clinical Criteria",
+        "Frequency Limitations",
+        "Billing and Modifier Rules"
+      ],
+      "text": "SYNTHETIC SAMPLE POLICY FOR TESTING ONLY — NOT AN OFFICIAL PAYER DOCUMENT\nMedicare Reference Benchmark — Sleep Testing (Synthetic NCD\nStyle)\nPayer: CMS Medicare (NCD/LCD)\nPolicy ID: SYN-CMS-NCD-240.4\nVersion: 1.0\nMedical Service: Sleep Studies and Polysomnography\nPublication Date: 2025-11-15\nEffective Date: 2026-01-01\nCoverage Decision:\nDiagnostic sleep testing is conditionally covered when reasonable and necessary to diagnose obstructive sleep apnea.\nPrior Authorization:\nPrior authorization is not required under the Medicare fee-for-service reference baseline.\nClinical Criteria:\nApplicable ICD-10 diagnosis code reference: G47.33.\nTesting may be ordered by the treating practitioner prior to PAP therapy initiation.\nFrequency Limitations:\nRepeat testing is covered only when clinical circumstances change substantially.\nBilling and Modifier Rules:\nSubmit procedure codes 95810, 95811, G0398, G0399, or G0400 with appropriate site-of-service coding.\nDo not unbundle scoring or technologist attendance from the global sleep study code.",
+      "tables": [],
+      "ocr_applied": false
+    }
+  ],
+  "full_text": "--- PAGE 1 ---\nSYNTHETIC SAMPLE POLICY FOR TESTING ONLY — NOT AN OFFICIAL PAYER DOCUMENT\nMedicare Reference Benchmark — Sleep Testing (Synthetic NCD\nStyle)\nPayer: CMS Medicare (NCD/LCD)\nPolicy ID: SYN-CMS-NCD-240.4\nVersion: 1.0\nMedical Service: Sleep Studies and Polysomnography\nPublication Date: 2025-11-15\nEffective Date: 2026-01-01\nCoverage Decision:\nDiagnostic sleep testing is conditionally covered when reasonable and necessary to diagnose obstructive sleep apnea.\nPrior Authorization:\nPrior authorization is not required under the Medicare fee-for-service reference baseline.\nClinical Criteria:\nApplicable ICD-10 diagnosis code reference: G47.33.\nTesting may be ordered by the treating practitioner prior to PAP therapy initiation.\nFrequency Limitations:\nRepeat testing is covered only when clinical circumstances change substantially.\nBilling and Modifier Rules:\nSubmit procedure codes 95810, 95811, G0398, G0399, or G0400 with appropriate site-of-service coding.\nDo not unbundle scoring or technologist attendance from the global sleep study code."
+}

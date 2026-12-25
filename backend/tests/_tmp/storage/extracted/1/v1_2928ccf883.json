@@ -1,0 +1,66 @@
+{
+  "content_type": "application/pdf",
+  "page_count": 2,
+  "table_count": 1,
+  "ocr_used": false,
+  "ocr_status": "not_needed",
+  "pages": [
+    {
+      "page_number": 1,
+      "section_headings": [
+        "Policy ID: SYN-UHC-SLEEP-001",
+        "Effective Date: 2026-02-01",
+        "Coverage Decision",
+        "Prior Authorization",
+        "Clinical Criteria",
+        "Frequency Limitations",
+        "Exclusions",
+        "Documentation Requirements",
+        "Billing and Modifier Rules"
+      ],
+      "text": "SYNTHETIC SAMPLE POLICY FOR TESTING ONLY — NOT AN OFFICIAL PAYER DOCUMENT\nSleep Studies and Polysomnography — Commercial Policy (Synthetic\nv1)\nPayer: UnitedHealthcare\nPolicy ID: SYN-UHC-SLEEP-001\nVersion: 1.0\nMedical Service: Sleep Studies and Polysomnography\nPublication Date: 2026-01-10\nEffective Date: 2026-02-01\nCoverage Decision:\nAttended facility-based polysomnography is conditionally covered when criteria for suspected obstructive sleep apnea\nare met.\nPrior Authorization:\nPrior authorization is required for attended facility-based polysomnography (Codes: 95810, 95811).\nUnattended home sleep apnea testing (Code: 95806) does not require prior authorization for uncomplicated adult\npatients.\nClinical Criteria:\nPatient is 18 years of age or older with documented symptoms of obstructive sleep apnea.\nDiagnosis code reference must include G47.33 or G47.30 supported by clinical evaluation notes.\nHome sleep apnea testing is preferred first-line unless significant cardiopulmonary comorbidity is present.\nFrequency Limitations:\nRepeat diagnostic sleep study is limited to once per 12 months unless a clinically significant change occurs.\nExclusions:\nRoutine screening sleep studies in asymptomatic individuals are not covered.\nUnattended sleep testing for pediatric patients under 18 years of age is not covered under this policy.\nDocumentation Requirements:\nSubmit physician sleep evaluation record documenting daytime sleepiness score and physical exam.\nBilling and Modifier Rules:\nTechnical and professional components billed separately must append modifier TC or modifier 26.\nSplit-night evaluation and titration are bundled as a single payable session per night.\nReference Code Table (Codes Only — No Licensed CPT Descriptions):",
+      "tables": [],
+      "ocr_applied": false
+    },
+    {
+      "page_number": 2,
+      "section_headings": [
+        "Code Reference",
+        "Code System",
+        "Procedure Code Ref"
+      ],
+      "text": "Code Reference\nCode System\nInternal Category Label\n95810\nProcedure Code Ref\nFacility sleep study\n95811\nProcedure Code Ref\nSplit-night sleep study\n95806\nProcedure Code Ref\nHome sleep apnea test\nG47.33\nICD-10 Ref\nOSA diagnosis ref",
+      "tables": [
+        [
+          [
+            "Code Reference",
+            "Code System",
+            "Internal Category Label"
+          ],
+          [
+            "95810",
+            "Procedure Code Ref",
+            "Facility sleep study"
+          ],
+          [
+            "95811",
+            "Procedure Code Ref",
+            "Split-night sleep study"
+          ],
+          [
+            "95806",
+            "Procedure Code Ref",
+            "Home sleep apnea test"
+          ],
+          [
+            "G47.33",
+            "ICD-10 Ref",
+            "OSA diagnosis ref"
+          ]
+        ]
+      ],
+      "ocr_applied": false
+    }
+  ],
+  "full_text": "--- PAGE 1 ---\nSYNTHETIC SAMPLE POLICY FOR TESTING ONLY — NOT AN OFFICIAL PAYER DOCUMENT\nSleep Studies and Polysomnography — Commercial Policy (Synthetic\nv1)\nPayer: UnitedHealthcare\nPolicy ID: SYN-UHC-SLEEP-001\nVersion: 1.0\nMedical Service: Sleep Studies and Polysomnography\nPublication Date: 2026-01-10\nEffective Date: 2026-02-01\nCoverage Decision:\nAttended facility-based polysomnography is conditionally covered when criteria for suspected obstructive sleep apnea\nare met.\nPrior Authorization:\nPrior authorization is required for attended facility-based polysomnography (Codes: 95810, 95811).\nUnattended home sleep apnea testing (Code: 95806) does not require prior authorization for uncomplicated adult\npatients.\nClinical Criteria:\nPatient is 18 years of age or older with documented symptoms of obstructive sleep apnea.\nDiagnosis code reference must include G47.33 or G47.30 supported by clinical evaluation notes.\nHome sleep apnea testing is preferred first-line unless significant cardiopulmonary comorbidity is present.\nFrequency Limitations:\nRepeat diagnostic sleep study is limited to once per 12 months unless a clinically significant change occurs.\nExclusions:\nRoutine screening sleep studies in asymptomatic individuals are not covered.\nUnattended sleep testing for pediatric patients under 18 years of age is not covered under this policy.\nDocumentation Requirements:\nSubmit physician sleep evaluation record documenting daytime sleepiness score and physical exam.\nBilling and Modifier Rules:\nTechnical and professional components billed separately must append modifier TC or modifier 26.\nSplit-night evaluation and titration are bundled as a single payable session per night.\nReference Code Table (Codes Only — No Licensed CPT Descriptions):\n\n--- PAGE 2 ---\nCode Reference\nCode System\nInternal Category Label\n95810\nProcedure Code Ref\nFacility sleep study\n95811\nProcedure Code Ref\nSplit-night sleep study\n95806\nProcedure Code Ref\nHome sleep apnea test\nG47.33\nICD-10 Ref\nOSA diagnosis ref"
+}

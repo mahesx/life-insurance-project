@@ -1,0 +1,26 @@
+{
+  "content_type": "application/pdf",
+  "page_count": 1,
+  "table_count": 0,
+  "ocr_used": false,
+  "ocr_status": "not_needed",
+  "pages": [
+    {
+      "page_number": 1,
+      "section_headings": [
+        "Policy ID: SYN-UHC-SLEEP-001",
+        "Effective Date: 2026-09-01",
+        "Coverage Decision",
+        "Prior Authorization",
+        "Clinical Criteria",
+        "Frequency Limitations",
+        "Exclusions",
+        "Billing and Modifier Rules"
+      ],
+      "text": "SYNTHETIC SAMPLE POLICY FOR TESTING ONLY — NOT AN OFFICIAL PAYER DOCUMENT\nSleep Studies and Polysomnography — Commercial Policy (Synthetic\nv2)\nPayer: UnitedHealthcare\nPolicy ID: SYN-UHC-SLEEP-001\nVersion: 2.0\nMedical Service: Sleep Studies and Polysomnography\nPublication Date: 2026-08-01\nEffective Date: 2026-09-01\nLast Updated: 2026-08-01\nCoverage Decision:\nAttended facility-based polysomnography is conditionally covered when criteria for suspected obstructive sleep apnea\nare met.\nPrior Authorization:\nPrior authorization is required for both attended polysomnography and unattended home sleep apnea testing.\nClinical Criteria:\nPatient is 18 years of age or older with documented symptoms of obstructive sleep apnea and adequate trial of\nconservative hygiene guidance.\nDiagnosis code reference must include G47.33.\nFrequency Limitations:\nRepeat diagnostic sleep study is limited to once per 24 months unless documented weight change exceeding 10\npercent occurs.\nExclusions:\nRoutine screening sleep studies in asymptomatic individuals are not covered.\nBilling and Modifier Rules:\nTechnical and professional components billed separately must append modifier TC or modifier 26.\nModifier 59 is required only when distinct separate procedural services are documented.",
+      "tables": [],
+      "ocr_applied": false
+    }
+  ],
+  "full_text": "--- PAGE 1 ---\nSYNTHETIC SAMPLE POLICY FOR TESTING ONLY — NOT AN OFFICIAL PAYER DOCUMENT\nSleep Studies and Polysomnography — Commercial Policy (Synthetic\nv2)\nPayer: UnitedHealthcare\nPolicy ID: SYN-UHC-SLEEP-001\nVersion: 2.0\nMedical Service: Sleep Studies and Polysomnography\nPublication Date: 2026-08-01\nEffective Date: 2026-09-01\nLast Updated: 2026-08-01\nCoverage Decision:\nAttended facility-based polysomnography is conditionally covered when criteria for suspected obstructive sleep apnea\nare met.\nPrior Authorization:\nPrior authorization is required for both attended polysomnography and unattended home sleep apnea testing.\nClinical Criteria:\nPatient is 18 years of age or older with documented symptoms of obstructive sleep apnea and adequate trial of\nconservative hygiene guidance.\nDiagnosis code reference must include G47.33.\nFrequency Limitations:\nRepeat diagnostic sleep study is limited to once per 24 months unless documented weight change exceeding 10\npercent occurs.\nExclusions:\nRoutine screening sleep studies in asymptomatic individuals are not covered.\nBilling and Modifier Rules:\nTechnical and professional components billed separately must append modifier TC or modifier 26.\nModifier 59 is required only when distinct separate procedural services are documented."
+}

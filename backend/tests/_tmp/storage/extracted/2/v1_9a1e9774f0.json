@@ -1,0 +1,25 @@
+{
+  "content_type": "application/pdf",
+  "page_count": 1,
+  "table_count": 0,
+  "ocr_used": false,
+  "ocr_status": "not_needed",
+  "pages": [
+    {
+      "page_number": 1,
+      "section_headings": [
+        "Policy ID: SYN-AETNA-CPB-004",
+        "Effective Date: 2026-04-01",
+        "Coverage Decision",
+        "Prior Authorization",
+        "Clinical Criteria",
+        "Frequency Limitations",
+        "Billing and Modifier Rules"
+      ],
+      "text": "SYNTHETIC SAMPLE POLICY FOR TESTING ONLY — NOT AN OFFICIAL PAYER DOCUMENT\nObstructive Sleep Apnea Testing Bulletin (Synthetic)\nPayer: Aetna\nPolicy ID: SYN-AETNA-CPB-004\nVersion: 1.0\nMedical Service: Home Sleep Apnea Test and Polysomnography\nPublication Date: 2026-03-01\nEffective Date: 2026-04-01\nCoverage Decision:\nHome sleep apnea testing is covered for adults with high pretest probability of obstructive sleep apnea.\nPrior Authorization:\nPrior authorization is not required for home sleep apnea test codes 95806 or G0399.\nClinical Criteria:\nAdults aged 18 years and older with witnessed apnea or habitual snoring.\nDiagnosis code references: G47.33, G47.31.\nCoverage is evaluated on a case-by-case basis for complex neuromuscular disorders.\nFrequency Limitations:\nRepeat study is limited to once every 3 years unless therapy failure is documented.\nBilling and Modifier Rules:\nGlobal billing is expected when one entity provides both equipment and interpretation.\nUse modifier 26 only for professional interpretation when equipment is owned by another entity.",
+      "tables": [],
+      "ocr_applied": false
+    }
+  ],
+  "full_text": "--- PAGE 1 ---\nSYNTHETIC SAMPLE POLICY FOR TESTING ONLY — NOT AN OFFICIAL PAYER DOCUMENT\nObstructive Sleep Apnea Testing Bulletin (Synthetic)\nPayer: Aetna\nPolicy ID: SYN-AETNA-CPB-004\nVersion: 1.0\nMedical Service: Home Sleep Apnea Test and Polysomnography\nPublication Date: 2026-03-01\nEffective Date: 2026-04-01\nCoverage Decision:\nHome sleep apnea testing is covered for adults with high pretest probability of obstructive sleep apnea.\nPrior Authorization:\nPrior authorization is not required for home sleep apnea test codes 95806 or G0399.\nClinical Criteria:\nAdults aged 18 years and older with witnessed apnea or habitual snoring.\nDiagnosis code references: G47.33, G47.31.\nCoverage is evaluated on a case-by-case basis for complex neuromuscular disorders.\nFrequency Limitations:\nRepeat study is limited to once every 3 years unless therapy failure is documented.\nBilling and Modifier Rules:\nGlobal billing is expected when one entity provides both equipment and interpretation.\nUse modifier 26 only for professional interpretation when equipment is owned by another entity."
+}
